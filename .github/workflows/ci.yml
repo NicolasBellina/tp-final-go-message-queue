@@ -1,0 +1,24 @@
+name: Vérification Go
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+          cache: false
+      - name: Formatage
+        run: test -z "$(gofmt -l .)"
+      - name: Tests et concurrence
+        run: go test -race -cover ./...
+      - name: Analyse statique
+        run: go vet ./...
+      - name: Compilation
+        run: go build -o /dev/null .

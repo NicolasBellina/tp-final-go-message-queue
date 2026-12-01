@@ -1,0 +1,6 @@
+.tools/
+.DS_Store
+*.test
+coverage.out
+/tp-final-go-message-queue
+/canal
