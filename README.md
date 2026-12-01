@@ -4,7 +4,7 @@ File de messages asynchrone entre trois goroutines, réalisée pour le TP final 
 
 ## Utilisation de l’intelligence artificielle
 
-J’ai utilisé l’intelligence artificielle pour m’accompagner sur plusieurs aspects de ce TP, notamment le développement, la résolution de problèmes techniques, les tests et la documentation.
+J’ai utilisé l’intelligence artificielle pour m’accompagner sur plusieurs aspects de ce TP, notamment la résolution de problèmes techniques et les tests ainsi qu'une partie de la documentation.
 
 ## Lancer le projet
 
